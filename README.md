@@ -1,14 +1,18 @@
-# That's My Best: Model-Proposed Answer Keys Under Machine-Checkable Invariants
+<h1 align="center">That's My Best: Model-Proposed Answer Keys Under Machine-Checkable Invariants</h1>
 
-[![CI](https://github.com/abouchard11/thats-my-best-engineering-case-study/actions/workflows/ci.yml/badge.svg)](https://github.com/abouchard11/thats-my-best-engineering-case-study/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23503118.svg)](https://doi.org/10.5281/zenodo.23503118)
+<p align="center">
+  <a href="https://github.com/abouchard11/thats-my-best-engineering-case-study/actions/workflows/ci.yml"><img src="https://github.com/abouchard11/thats-my-best-engineering-case-study/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://doi.org/10.5281/zenodo.23503118"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23503118.svg" alt="DOI"></a>
+</p>
 
-**Screenshots in. A playable social memory test out.**
+<p align="center"><b>Screenshots in. A playable social memory test out.</b></p>
 
-[Live product](https://thatsmybest.com/) ·
-[iPhone app](https://apps.apple.com/us/app/thats-my-best-ai-friend-quiz/id6788340469) ·
-[Engineering workfolio](https://midnightdev.dev/build-room) ·
-[Product case study](https://midnightdev.dev/work/thatsmybest)
+<p align="center">
+  <a href="https://thatsmybest.com/">Live product</a> ·
+  <a href="https://apps.apple.com/us/app/thats-my-best-ai-friend-quiz/id6788340469">iPhone app</a> ·
+  <a href="https://midnightdev.dev/build-room">Engineering workfolio</a> ·
+  <a href="https://midnightdev.dev/work/thatsmybest">Product case study</a>
+</p>
 
 > **Generate boldly. Validate cheaply. Kill ruthlessly. Scale what survives.**
 
