@@ -150,3 +150,7 @@ engineer in Houston, Texas.
 ## Rights
 
 **Creative Commons Attribution 4.0 International (CC BY 4.0).** See [LICENSE](LICENSE). The code samples in this repository may additionally be used under the Apache License 2.0.
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
